@@ -1,0 +1,13 @@
+1,Polera básica,ropa,7990
+2,Pantalón jeans,ropa,19990
+3,Audífonos Bluetooth,tecnologia,24990
+4,Teclado USB,tecnologia,12990
+5,Lámpara de escritorio,hogar,15990
+6,Poleron grueso,ropa,10000
+7,Pantalón corto,ropa,5990
+8,Calculadora,tecnologia,3990
+9,Mouse USB,tecnologia,11990
+10,Escritorio blanco,hogar,35990
+12,Calcetines,ropa,1500
+13,Polera de Dragon Ball,ropa,6000
+14,Tablet,tecnologia,60000
